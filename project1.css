@@ -1,0 +1,37 @@
+body {
+  background: #222;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.keys {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.keys div {
+  border: 2px solid #fff;
+  border-radius: 5px;
+  margin: 10px;
+  padding: 20px;
+  transition: all 0.1s ease;
+  cursor: pointer;
+}
+
+.keys div kbd {
+  font-size: 24px;
+  display: block;
+}
+
+.keys div .sound {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.keys div.playing {
+  transform: scale(1.1);
+  border-color: yellow;
+  box-shadow: 0 0 10px yellow;
+}
